@@ -29,7 +29,7 @@ and can't be undone.
 
 ## Rules GooseDM keeps (don't try to work around them)
 
-- At most 3 DMs per person per post, one per comment.
+- One reply per person per post; their later comments on it are skipped.
 - Instagram's hourly limit is never passed; extra DMs wait in a queue, so "queued" isn't an error.
 - Instagram only allows a private reply within 7 days of a comment, so GooseDM only retries within 6.
 - The Free plan sends 300 first DMs a month and adds "Sent with GooseDM". Reminders (`followup_text`) need Creator or up.
@@ -38,6 +38,6 @@ and can't be undone.
 
 - REST base: `https://goosedm.com/api/v1`, header `Authorization: Bearer gdm_...` (keys from https://goosedm.com/app/keys).
 - Full reference: https://goosedm.com/docs/api.md (Markdown, best for reading) and https://goosedm.com/openapi.json.
-- SDKs (on npm and PyPI as `goosedm` once published; otherwise use plain HTTP): `new GooseDM().listAccounts()` in
+- SDKs: `npm install goosedm` and `pip install goosedm`. `new GooseDM().listAccounts()` in
   JavaScript, `GooseDM().list_accounts()` in Python. Method names are the MCP tool names, camelCase in JavaScript.
 - Errors come back as `{ "error": { "code", "message" } }`. 429 `slow_down` means over 120 requests a minute: wait and retry.
