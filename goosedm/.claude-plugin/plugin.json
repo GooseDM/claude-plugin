@@ -1,0 +1,10 @@
+{
+  "name": "goosedm",
+  "version": "1.0.0",
+  "description": "Set up Instagram comment-to-DM automations, read post stats and fix failed DMs by asking.",
+  "author": { "name": "GooseDM", "email": "hello@goosedm.com", "url": "https://goosedm.com" },
+  "homepage": "https://goosedm.com/developers",
+  "license": "MIT",
+  "keywords": ["instagram", "dm", "automation", "goosedm"],
+  "mcpServers": { "goosedm": { "type": "http", "url": "https://goosedm.com/mcp" } }
+}

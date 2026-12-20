@@ -1,0 +1,14 @@
+{
+  "name": "goosedm",
+  "owner": { "name": "GooseDM", "email": "hello@goosedm.com" },
+  "metadata": { "description": "Run GooseDM's Instagram comment-to-DM automations from Claude Code." },
+  "plugins": [
+    {
+      "name": "goosedm",
+      "source": "./goosedm",
+      "description": "Set up Instagram comment-to-DM automations, read post stats and fix failed DMs by asking.",
+      "category": "marketing",
+      "homepage": "https://goosedm.com/developers"
+    }
+  ]
+}
