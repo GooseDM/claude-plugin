@@ -19,7 +19,7 @@ Use the `goosedm` MCP tools. Always start with `list_accounts` to get an `accoun
   `media_id` null means every post. Write `{username}` in `opening_text` to include their username.
 - **Is it working?** `list_activity` shows what happened to each matching comment. Failed and skipped ones carry the
   reason in plain words. `retry_dm` queues a failed first DM again while `can_retry` is true.
-- **Numbers:** `get_post_stats` (per post, Creator plan and up) and `get_daily_stats` (last 90 days, every plan).
+- **Numbers:** `get_post_stats` (per post, every plan) and `get_daily_stats` (last 90 days, every plan).
 - **Try before going live:** `set_test_mode` with `test_mode: true` records who would be messaged and sends nothing.
   `list_test_runs` shows them. Turning it off sends what was held.
 - **Plan and limits:** `get_usage`.
@@ -32,7 +32,7 @@ and can't be undone.
 - One reply per person per post; their later comments on it are skipped.
 - Instagram's hourly limit is never passed; extra DMs wait in a queue, so "queued" isn't an error.
 - Instagram only allows a private reply within 7 days of a comment, so GooseDM only retries within 6.
-- The Free plan sends 300 first DMs a month and adds "Sent with GooseDM". Reminders (`followup_text`) need Creator or up.
+- The Free plan sends 300 first DMs a month and adds "Sent with GooseDM". Reminders (`followup_text`) and per-post stats are on every plan.
 
 ## Writing code against the API
 
